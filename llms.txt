@@ -1,0 +1,32 @@
+# Philippines ZIP Codes Database (Mga ZIP Code ng Pilipinas)
+
+> Philippine ZIP codes database. 1,977 ZIP codes with locations. Kumpletong listahan ng ZIP code sa Pilipinas.
+
+This repository contains a database of philippines zip codes database (mga zip code ng pilipinas) covering 1 datasets with 1,977 records.
+
+## Available Formats
+
+- SQLite database (.db) — ready to query
+- SQL dump (.sql) — import into MySQL, PostgreSQL, MariaDB, etc.
+- Excel, CSV, PDF — available at https://listbase.org
+
+## Data Structure
+
+Table: `zip_codes`
+- `zip_code` (TEXT NOT NULL)
+- `lokasyon` (TEXT)
+- `is_multi_lokasyon` (BOOLEAN)
+
+## Download
+
+- GitHub Releases: https://github.com/listbase-org/postal-codes-philippines-databases/releases
+- Excel/CSV/PDF: https://listbase.org/tl/reference/
+
+## License
+
+MIT — Free to use for any purpose.
+
+## About
+
+Maintained by ListBase.org — Free Reference Tables & Lists
+Website: https://listbase.org
